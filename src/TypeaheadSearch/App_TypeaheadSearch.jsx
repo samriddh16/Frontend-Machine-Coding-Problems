@@ -12,7 +12,7 @@ function App_TypeaheadSearch() {
         new Promise((resolve) => {
             setTimeout(() => {
                 resolve(Suggestions);
-            }, 3000);
+            }, 4000);
         }).then((data) => {
             setSuggestions(data);
             setIsLoading(false);
